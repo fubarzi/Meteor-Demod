@@ -17,6 +17,10 @@ The portable ZIP includes the full usage guide in `README.md`. Set your own stat
 - Added an animated decoding display in the Demodulator tab’s RAW IQ circle while IQ or CADU files load.
 - Removed the “Fubar Built” title badge.
 
+## RSPdx bias tee power
+
+RSPdx/RSPdxR2 supplies bias power only on antenna B, rated 4.7 V at 100 mA. The Nooelec SAWbird+ NOAA draws about 180 mA, above that limit, so use its external USB or DC power input and leave Meteor Demod’s bias tee unchecked. Use only one LNA power input at a time. The standard SAWbird NOAA has a lower current draw; check the label before choosing a power source.
+
 ## Images and mosaics
 
 In the Images tab, **WIDEN IMAGE** doubles a narrow image's width and fits the whole widened result in the viewer. The widened shape stays consistent as you zoom or resize, and the button stays selected when you switch images. **Save a Copy** and **Crop** use the widened result; the original decode remains unchanged.
