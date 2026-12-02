@@ -4,12 +4,31 @@ Meteor Demod is a Windows desktop receiver for Meteor M2-3 and M2-4 LRPT weather
 
 ## Download
 
-Get the Windows installer or portable ZIP from [Meteor Demod 1.0.37](https://github.com/fubarzi/Meteor-Demod/releases/tag/v1.0.37).
+Get the Windows installer or portable ZIP from [latest release](https://github.com/fubarzi/Meteor-Demod/releases/latest).
 
-- **Installer:** `MeteorDemod-Setup-1.0.37.exe`
-- **Portable:** `MeteorDemod-Portable-1.0.37.zip` — extract it and run `MeteorDemod.exe`.
+- **Installer:** `MeteorDemod-Setup-1.0.41.exe`
+- **Portable:** `MeteorDemod-Portable-1.0.41.zip` — extract it and run `MeteorDemod.exe`.
 
 The portable ZIP includes the full usage guide in `README.md`. Set your own station grid and receiver after opening the app. A 137 MHz weather satellite antenna and supported SDR are required for reception. SDRplay devices require the [SDRplay Hardware API for Windows](https://sdrplay.com/hardware-api/).
+
+## New in 1.0.41
+
+- Replaced the Images tab's Crop button with RESIZE IMAGE. Select it, then drag on the picture: sideways changes width, up or down changes height. The adjusted proportions are saved for each image and included in Save a Copy.
+- FIT fits the adjusted shape in the viewer; More → Reset image proportions restores the original shape.
+
+## New in 1.0.40
+
+- City and border overlays now follow the orientation of repaired images, including older repairs whose pixels were saved after rotation.
+- The Images view has a visible drag grip between the picture and editing controls. Its position is saved when the app closes.
+
+## New in 1.0.39
+
+- Fix missing scan lines now preserves corrected display proportions when the repaired image reopens. Repaired images saved by older versions also display at the corrected width when their decoded pass is available.
+
+## New in 1.0.38
+
+- Decoded MSU-MR images now display at SatDump's corrected width in both image viewers. Already corrected images keep their native proportions.
+- Removed the WIDEN IMAGE button. Save a Copy and Crop use the corrected view; original decoded files are unchanged.
 
 ## New in 1.0.37
 
@@ -29,7 +48,11 @@ RSPdx/RSPdxR2 supplies bias power only on antenna B, rated 4.7 V at 100 mA. The 
 
 ## Images and mosaics
 
-In the Images tab, **WIDEN IMAGE** doubles a narrow image's width and fits the whole widened result in the viewer. The widened shape stays consistent as you zoom or resize, and the button stays selected when you switch images. **Save a Copy** and **Crop** use the widened result; the original decode remains unchanged.
+Decoded MSU-MR swaths automatically display at the width of SatDump's corrected product (2800 pixels for a standard 1568-pixel raw scan). Already corrected images and unrelated pictures keep their native proportions. **Fix missing scan lines** and **Save a Copy** keep the corrected display proportions; the original decode remains unchanged.
+
+Drag the vertical grip between the image and Edit Image controls to resize the viewer. The picture refits as you drag, and the position is restored when you reopen the app. The viewer shows a satellite swath rather than a geographically projected world map.
+
+To change the picture's width-to-height proportion, select RESIZE IMAGE and drag on the picture. The source decode is unchanged; Save a Copy exports the adjusted result.
 
 Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Black & White** directly from the saved image, including older mosaics whose original decoded passes are unavailable. Channel-based looks remain available when their source passes and required channels are present. If you select another pass-based look while one is processing, the latest selection runs next.
 
@@ -37,7 +60,7 @@ Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Blac
 
 | File | SHA-256 |
 | --- | --- |
-| `MeteorDemod-Setup-1.0.37.exe` | `0F3952D8F06B437A129213F8111D2B0F40406BDB2D71B7770ACE177BC3131FCB` |
-| `MeteorDemod-Portable-1.0.37.zip` | `BF327D9F36AF1C5BFEAB2C5F31E6D9F4D8861E813C6493F8296818A73D7CF47C` |
+| `MeteorDemod-Setup-1.0.41.exe` | `7C2CD3506FAFF7080AC20F17F97107AFDA3F3811BEC2805767B09BD64943A818` |
+| `MeteorDemod-Portable-1.0.41.zip` | `A1E481EF42A05FAB4F5B884A9F6F353D51921A248FE4F2EE0EEC2FB288E8484E` |
 
 The release packages include SatDump 1.2.2 and its license and source archive. This repository currently distributes the Windows build.
