@@ -36,6 +36,12 @@ The portable ZIP includes the full usage guide in `README.md`. Set your own stat
 - Capture and imported IQ/CADU decoding save a separate **MSU-MR (Filled)** product set alongside the original images. Available channel, false-colour, infrared, corrected, and map images are included. Local RGB, IR, and precipitation views use filled channels when available.
 - **Fix Null Lines** now handles short gaps, wider bands, and gaps in individual colour channels. Repaired results are saved separately. The original image and CADU remain intact. Missing scan rows are visual estimates, not recovered satellite measurements.
 
+## New in 1.0.35
+
+- Added SDRplay RSP capture, including RSPdx/RSPdxR2 antenna A/B/C selection, RSP2 antenna selection, and RSPduo tuner/input selection. The app remembers antenna and gain settings per device.
+- Added an animated decoding display in the Demodulator tab’s RAW IQ circle while IQ or CADU files load.
+- Removed the “Fubar Built” title badge.
+
 ## Example composite
 
 The [AVHRR 221 two-pass composite](https://github.com/fubarzi/Meteor-Demod/releases/download/v1.0.37/Meteor_Best_2026-11-27_AVHRR221.png) combines Meteor M2-3 and M2-4 passes received on 27 November 2026. Estimated missing scan rows were repaired in copies of the decoded images.
