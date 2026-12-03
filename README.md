@@ -6,10 +6,16 @@ Meteor Demod is a Windows desktop receiver for Meteor M2-3 and M2-4 LRPT weather
 
 Get the Windows installer or portable ZIP from [latest release](https://github.com/fubarzi/Meteor-Demod/releases/latest).
 
-- **Installer:** `MeteorDemod-Setup-1.0.47.exe`
-- **Portable:** `MeteorDemod-Portable-1.0.47.zip` — extract it and run `MeteorDemod.exe`.
+- **Installer:** `MeteorDemod-Setup-1.0.48.exe`
+- **Portable:** `MeteorDemod-Portable-1.0.48.zip` — extract it and run `MeteorDemod.exe`.
 
 The portable ZIP includes the [full step-by-step tutorial](TUTORIAL.md) and detailed reference guide in `README.md`. Open **FILE → Full Tutorial** inside the app. Set your own station grid and receiver after opening the app. A 137 MHz weather satellite antenna and supported SDR are required for reception. SDRplay devices require the [SDRplay Hardware API for Windows](https://sdrplay.com/hardware-api/).
+
+## New in 1.0.48
+
+- During a daylight pass, the received-image preview opens MCIR. At night it opens an available decoded thermal infrared channel, preferring Channel 5 (10.8 µm) and then Channel 4 (3.9 µm). This avoids nearly black projected 3.9 µm preview files.
+- Infrared channels remain visible in the shorter enhancement list when available. An image or enhancement you select stays visible while live decoding continues.
+- A CADU file alone contains frames, not a viewable image. If no channel PNG was decoded, open the CADU for offline decoding and check the Event Log for missing or invalid frames.
 
 ## New in 1.0.47
 
@@ -78,7 +84,7 @@ Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Blac
 
 | File | SHA-256 |
 | --- | --- |
-| `MeteorDemod-Setup-1.0.47.exe` | `0BD1156F66A9955656F8BF35687DB8EEC78AA5D0E75A67D31187A3B50585A17A` |
-| `MeteorDemod-Portable-1.0.47.zip` | `155CCAA3FB09D3866367A1F7D66D57379F061E078174F7055773AEAA0FAEB25C` |
+| `MeteorDemod-Setup-1.0.48.exe` | `1A60FDF8A8CA43FA2DF7E485463BF345A2F9196D3B7285E26D0B313F1689103C` |
+| `MeteorDemod-Portable-1.0.48.zip` | `A9D36693A61CC7D3749DF041BC3186FEC0716CBE45EA4E63E31D67A2156D89CE` |
 
 The release packages include SatDump 1.2.2 and its license and source archive. This repository currently distributes the Windows build.
