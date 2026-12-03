@@ -6,10 +6,14 @@ Meteor Demod is a Windows desktop receiver for Meteor M2-3 and M2-4 LRPT weather
 
 Get the Windows installer or portable ZIP from [latest release](https://github.com/fubarzi/Meteor-Demod/releases/latest).
 
-- **Installer:** `MeteorDemod-Setup-1.0.46.exe`
-- **Portable:** `MeteorDemod-Portable-1.0.46.zip` — extract it and run `MeteorDemod.exe`.
+- **Installer:** `MeteorDemod-Setup-1.0.47.exe`
+- **Portable:** `MeteorDemod-Portable-1.0.47.zip` — extract it and run `MeteorDemod.exe`.
 
-The portable ZIP includes the full usage guide in `README.md`. Set your own station grid and receiver after opening the app. A 137 MHz weather satellite antenna and supported SDR are required for reception. SDRplay devices require the [SDRplay Hardware API for Windows](https://sdrplay.com/hardware-api/).
+The portable ZIP includes the [full step-by-step tutorial](TUTORIAL.md) and detailed reference guide in `README.md`. Open **FILE → Full Tutorial** inside the app. Set your own station grid and receiver after opening the app. A 137 MHz weather satellite antenna and supported SDR are required for reception. SDRplay devices require the [SDRplay Hardware API for Windows](https://sdrplay.com/hardware-api/).
+
+## New in 1.0.47
+
+- Added **FILE → Full Tutorial**, a walkthrough from SDR setup and station configuration through reception, image enhancements, cropping, mosaics, and offline decoding. **FILE → Instructions** remains the detailed reference guide.
 
 ## New in 1.0.46
 
@@ -74,7 +78,7 @@ Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Blac
 
 | File | SHA-256 |
 | --- | --- |
-| `MeteorDemod-Setup-1.0.46.exe` | `47477328CFE9FA129822D2195F0556D72CAF47B7D95FB2D5C67E61787CEA332F` |
-| `MeteorDemod-Portable-1.0.46.zip` | `EC1092A43958880851B98400AB908113A714A4C6CFE9552EAF7592B532137735` |
+| `MeteorDemod-Setup-1.0.47.exe` | `0BD1156F66A9955656F8BF35687DB8EEC78AA5D0E75A67D31187A3B50585A17A` |
+| `MeteorDemod-Portable-1.0.47.zip` | `155CCAA3FB09D3866367A1F7D66D57379F061E078174F7055773AEAA0FAEB25C` |
 
 The release packages include SatDump 1.2.2 and its license and source archive. This repository currently distributes the Windows build.
