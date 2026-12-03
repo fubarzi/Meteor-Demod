@@ -6,10 +6,18 @@ Meteor Demod is a Windows desktop receiver for Meteor M2-3 and M2-4 LRPT weather
 
 Get the Windows installer or portable ZIP from [latest release](https://github.com/fubarzi/Meteor-Demod/releases/latest).
 
-- **Installer:** `MeteorDemod-Setup-1.0.41.exe`
-- **Portable:** `MeteorDemod-Portable-1.0.41.zip` — extract it and run `MeteorDemod.exe`.
+- **Installer:** `MeteorDemod-Setup-1.0.46.exe`
+- **Portable:** `MeteorDemod-Portable-1.0.46.zip` — extract it and run `MeteorDemod.exe`.
 
 The portable ZIP includes the full usage guide in `README.md`. Set your own station grid and receiver after opening the app. A 137 MHz weather satellite antenna and supported SDR are required for reception. SDRplay devices require the [SDRplay Hardware API for Windows](https://sdrplay.com/hardware-api/).
+
+## New in 1.0.46
+
+- Restored **CROP IMAGE** alongside **RESIZE IMAGE**. City labels remain available after image enhancements, including mosaics.
+- Reused decoded images and completed previews so repeat enhancements and mosaic looks prepare faster.
+- The pass list follows the station's 10° minimum elevation setting.
+- Added the station temperature at the bottom of the sky header. It refreshes every 15 minutes, follows the selected interface colour, and can show Celsius or Fahrenheit from STATION.
+- Moved FILE beside the window name in the title bar. The temperature display is read-only; weather-source information is available in the app's About dialog.
 
 ## New in 1.0.41
 
@@ -58,7 +66,7 @@ Decoded MSU-MR swaths automatically display at the width of SatDump's corrected 
 
 Drag the vertical grip between the image and Edit Image controls to resize the viewer. The picture refits as you drag, and the position is restored when you reopen the app. The viewer shows a satellite swath rather than a geographically projected world map.
 
-To change the picture's width-to-height proportion, select RESIZE IMAGE and drag on the picture. The source decode is unchanged; Save a Copy exports the adjusted result.
+To change the picture's width-to-height proportion, select RESIZE IMAGE and drag on the picture. Use CROP IMAGE to select a smaller area. The source decode is unchanged; Save a Copy exports the displayed result.
 
 Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Black & White** directly from the saved image, including older mosaics whose original decoded passes are unavailable. Channel-based looks remain available when their source passes and required channels are present. If you select another pass-based look while one is processing, the latest selection runs next.
 
@@ -66,7 +74,7 @@ Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Blac
 
 | File | SHA-256 |
 | --- | --- |
-| `MeteorDemod-Setup-1.0.41.exe` | `7C2CD3506FAFF7080AC20F17F97107AFDA3F3811BEC2805767B09BD64943A818` |
-| `MeteorDemod-Portable-1.0.41.zip` | `A1E481EF42A05FAB4F5B884A9F6F353D51921A248FE4F2EE0EEC2FB288E8484E` |
+| `MeteorDemod-Setup-1.0.46.exe` | `47477328CFE9FA129822D2195F0556D72CAF47B7D95FB2D5C67E61787CEA332F` |
+| `MeteorDemod-Portable-1.0.46.zip` | `EC1092A43958880851B98400AB908113A714A4C6CFE9552EAF7592B532137735` |
 
 The release packages include SatDump 1.2.2 and its license and source archive. This repository currently distributes the Windows build.
