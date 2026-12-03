@@ -35,7 +35,7 @@ For a manual pass, choose the satellite and press **START CAPTURE** shortly befo
 
 The **LIVE WORLD TRACKER** shows both satellites, their ground tracks, the home marker and 10° range rings. **CENTER HOME** returns the map to your station. The **DEMODULATOR** panel reports Viterbi and frame status. A strong spectrum signal alone is not a decoded image: **LOCKED** appears only when the decoder reports frame sync. Use **EVENT LOG** for pass and error messages.
 
-During a good capture, **RECEIVED IMAGE** may show a partial preview. Using the recorded pass time and your home grid, it shows MCIR in daylight or an available infrared image at night. The original raw channel remains in the pass folder and image list. If it remains **WAITING FOR SATELLITE**, check the Event Log, signal level, antenna, frequency and symbol rate. A pass can produce a signal without enough valid frames to make an image.
+During a good capture, **RECEIVED IMAGE** may show a partial preview. Using the recorded pass time and your home grid, it shows MCIR in daylight or the decoded infrared channel 4 or 5 at night. The original raw channel remains in the pass folder and image list. Channel 4 infrared remains in EDIT IMAGE when fewer looks are shown. If the pass saved CADU but no channel PNG, no enhancement can be displayed until the CADU is decoded into an image. If it remains **WAITING FOR SATELLITE**, check the Event Log, signal level, antenna, frequency and symbol rate. A pass can produce a signal without enough valid frames to make an image.
 
 ## 5. Open and improve an image
 
