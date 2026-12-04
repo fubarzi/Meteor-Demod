@@ -6,10 +6,17 @@ Meteor Demod is a Windows desktop receiver for Meteor M2-3 and M2-4 LRPT weather
 
 Get the Windows installer or portable ZIP from [latest release](https://github.com/fubarzi/Meteor-Demod/releases/latest).
 
-- **Installer:** `MeteorDemod-Setup-1.0.48.exe`
-- **Portable:** `MeteorDemod-Portable-1.0.48.zip` — extract it and run `MeteorDemod.exe`.
+- **Installer:** `MeteorDemod-Setup-1.0.50.exe`
+- **Portable:** `MeteorDemod-Portable-1.0.50.zip` — extract it and run `MeteorDemod.exe`.
 
 The portable ZIP includes the [full step-by-step tutorial](TUTORIAL.md) and detailed reference guide in `README.md`. Open **FILE → Full Tutorial** inside the app. Set your own station grid and receiver after opening the app. A 137 MHz weather satellite antenna and supported SDR are required for reception. SDRplay devices require the [SDRplay Hardware API for Windows](https://sdrplay.com/hardware-api/).
+
+## New in 1.0.50
+
+- Fixed the blank **Received Image** chooser. It shows **Latest image** on startup and loads saved images when opened.
+- Restyled the station callsign with a neon glow that follows the interface colour picker, and fixed clipping at the bottom of the letters.
+- Kept the compact sky header so the main panels have more room.
+- Night Time Fire Detection appears only when its decoded channels and saved CADU are available; unavailable channel-based looks stay hidden.
 
 ## New in 1.0.48
 
@@ -84,7 +91,7 @@ Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Blac
 
 | File | SHA-256 |
 | --- | --- |
-| `MeteorDemod-Setup-1.0.48.exe` | `1A60FDF8A8CA43FA2DF7E485463BF345A2F9196D3B7285E26D0B313F1689103C` |
-| `MeteorDemod-Portable-1.0.48.zip` | `A9D36693A61CC7D3749DF041BC3186FEC0716CBE45EA4E63E31D67A2156D89CE` |
+| `MeteorDemod-Setup-1.0.50.exe` | `C8BE2C31F7DA3AF4AAD71212E4FA275A89539DB454BF28613011356050D38653` |
+| `MeteorDemod-Portable-1.0.50.zip` | `C5D96327449F8A60F3FC42ACF9923BFEDE75119886F9FEB3E4CADFDA5356BBA8` |
 
 The release packages include SatDump 1.2.2 and its license and source archive. This repository currently distributes the Windows build.
