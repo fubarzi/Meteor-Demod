@@ -35,13 +35,15 @@ For a manual pass, choose the satellite and press **START CAPTURE** shortly befo
 
 The **LIVE WORLD TRACKER** shows both satellites, their ground tracks, the home marker and 10° range rings. **CENTER HOME** returns the map to your station. The **DEMODULATOR** panel reports Viterbi and frame status. A strong spectrum signal alone is not a decoded image: **LOCKED** appears only when the decoder reports frame sync. Use **EVENT LOG** for pass and error messages.
 
-During a good capture, **RECEIVED IMAGE** may show a partial preview. Using the recorded pass time and your home grid, it shows MCIR in daylight or the decoded infrared channel 4 or 5 at night. The original raw channel remains in the pass folder and image list. Channel 4 infrared remains in EDIT IMAGE when fewer looks are shown. If the pass saved CADU but no channel PNG, no enhancement can be displayed until the CADU is decoded into an image. If it remains **WAITING FOR SATELLITE**, check the Event Log, signal level, antenna, frequency and symbol rate. A pass can produce a signal without enough valid frames to make an image.
+During a good capture, **RECEIVED IMAGE** may show a partial preview. Using the pass time and your home grid, it shows MCIR in daylight or the decoded infrared channel 4 or 5 at night. The original raw channel remains in the pass folder and image list. Channel 4 infrared remains in EDIT IMAGE when fewer looks are shown. If the pass saved CADU but no channel PNG, no enhancement can be displayed until the CADU is decoded into an image. If it remains **WAITING FOR SATELLITE**, check the Event Log, signal level, antenna, frequency and symbol rate. A pass can produce a signal without enough valid frames to make an image.
 
 ## 5. Open and improve an image
 
 Go to **IMAGES** and choose a received picture from the IMAGE list, or press **OPEN…** for a PNG, JPG, TIFF or CADU file. Use **FIT**, **100%** and the mouse wheel to inspect it. **ROTATE 180°** corrects an image that is upside down.
 
-Select a look in **EDIT IMAGE** to preview a colour or infrared enhancement. Some looks need channels or calibration that a particular pass did not receive; the panel reports when one cannot be made. Reprocessing a CADU can take longer than a local colour adjustment. Choose **SHOW ALL LOOKS** or **ADVANCED TOOLS** to see more choices, including individual channels, manual RGB assignments and channel equalization.
+Select a look in **EDIT IMAGE** to preview a colour or infrared enhancement. Some looks need channels or calibration that a particular pass did not receive; the list only shows looks supported by the selected pass. Reprocessing a CADU can take longer than a local colour adjustment. Choose **SHOW ALL LOOKS** or **ADVANCED TOOLS** to see more choices, including individual channels, manual RGB assignments and channel equalization.
+
+For a night pass, choose **Night Time Fire Detection (transparent)** to see possible hot pixels in red on the 10.8 µm thermal image. It needs decoded channels 4 and 5 plus the saved CADU. If channel 5 is missing, this look stays hidden. The red pixels are possible detections and can include noise.
 
 Use **CITIES** and **BORDERS** for map overlays on a geolocated decoded image. Adjust **CITY NAME SIZE**, **MAP X** and **MAP Y** if labels need resizing or positioning. These overlays remain available when you change looks, including mosaic looks, when the source pass has the needed location data. An unrelated imported picture may not have that data.
 
@@ -62,4 +64,3 @@ Use the **EDIT** tab to select a recorded IQ or CADU file. For raw IQ, verify it
 ## Where files and settings go
 
 Decoded images, CADU frames and logs go to `Pictures\Meteor Demod` by default; change the output location on EDIT. Mosaics go into its `Mosaics` folder. Temporary IQ captured by the app is removed after final decoding; imported IQ is not deleted. Station, receiver, map, panel and image preferences are saved for the next launch. Use **FILE → Instructions** for the detailed reference, or **FILE → About** for the installed version.
-
