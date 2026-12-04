@@ -6,10 +6,15 @@ Meteor Demod is a Windows desktop receiver for Meteor M2-3 and M2-4 LRPT weather
 
 Get the Windows installer or portable ZIP from [latest release](https://github.com/fubarzi/Meteor-Demod/releases/latest).
 
-- **Installer:** `MeteorDemod-Setup-1.0.50.exe`
-- **Portable:** `MeteorDemod-Portable-1.0.50.zip` — extract it and run `MeteorDemod.exe`.
+- **Installer:** `MeteorDemod-Setup-1.0.51.exe`
+- **Portable:** `MeteorDemod-Portable-1.0.51.zip` — extract it and run `MeteorDemod.exe`.
 
 The portable ZIP includes the [full step-by-step tutorial](TUTORIAL.md) and detailed reference guide in `README.md`. Open **FILE → Full Tutorial** inside the app. Set your own station grid and receiver after opening the app. A 137 MHz weather satellite antenna and supported SDR are required for reception. SDRplay devices require the [SDRplay Hardware API for Windows](https://sdrplay.com/hardware-api/).
+
+## New in 1.0.51
+
+- The Images editor shows the full bundled SatDump enhancement list by default. Looks compatible with a pass's decoded channels are selectable; the others remain visible with a missing-channel or CADU explanation.
+- Day passes with decoded channels 1, 2, 3, and 4 can use compatible looks such as Natural Color, AVHRR 3a21, MCIR, and NDVI. Presets needing channel 5 or 6 still require that channel.
 
 ## New in 1.0.50
 
@@ -91,7 +96,7 @@ Saved mosaics offer **Auto Contrast**, **Vivid Colour**, **Sharpen**, and **Blac
 
 | File | SHA-256 |
 | --- | --- |
-| `MeteorDemod-Setup-1.0.50.exe` | `C8BE2C31F7DA3AF4AAD71212E4FA275A89539DB454BF28613011356050D38653` |
-| `MeteorDemod-Portable-1.0.50.zip` | `C5D96327449F8A60F3FC42ACF9923BFEDE75119886F9FEB3E4CADFDA5356BBA8` |
+| `MeteorDemod-Setup-1.0.51.exe` | `DB25238F310DDA2C47B2158EEF532D07344A740802A72CB92A8F05FD3DD4144B` |
+| `MeteorDemod-Portable-1.0.51.zip` | `68C11F3BFA0E4F08103E23C447F176FF6C91A4385E318BBAE0754F4DCBA30399` |
 
 The release packages include SatDump 1.2.2 and its license and source archive. This repository currently distributes the Windows build.
