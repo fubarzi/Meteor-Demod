@@ -4,14 +4,14 @@ Windows desktop receiver and image editor for Meteor M2-3 and M2-4 LRPT weather 
 
 ## Download
 
-Get [Meteor Demod v1.0.62 Experimental](https://github.com/fubarzi/Meteor-Demod/releases/tag/v1.0.62):
+Get [Meteor Demod v1.0.63 Experimental](https://github.com/fubarzi/Meteor-Demod/releases/tag/v1.0.63):
 
-- **Installer:** run `MeteorDemod-Setup-1.0.62.exe`.
-- **Portable:** extract `MeteorDemod-Portable-1.0.62.zip` and run `MeteorDemod.exe`.
-- **Source:** download `MeteorDemod-Source-1.0.62.zip`.
+- **Installer:** [MeteorDemod-Setup-1.0.63.exe](https://github.com/fubarzi/Meteor-Demod/releases/download/v1.0.63/MeteorDemod-Setup-1.0.63.exe).
+- **Portable:** [MeteorDemod-Portable-1.0.63.zip](https://github.com/fubarzi/Meteor-Demod/releases/download/v1.0.63/MeteorDemod-Portable-1.0.63.zip). Extract it and run `MeteorDemod.exe`.
+- **Full source:** [MeteorDemod-Source-1.0.63.zip](https://github.com/fubarzi/Meteor-Demod/releases/download/v1.0.63/MeteorDemod-Source-1.0.63.zip).
 
-The daily mosaic combines usable day and night passes on one map. Mosaics can open with an MCIR preview when the original decoded passes are available. The image editor supports city text colours and shows only the home cross. The header marks this build EXPERIMENTAL.
+The saved STATION callsign appears beside a light blue dot at your home grid on geolocated received images and mosaics. Use **MY LOCATION** to show or hide it. Without a callsign, the marker remains a cross. The installer also includes the black UI accent fix.
 
-This version restores the SatDump SDR plugins and Meteor pipeline in the installer, and speeds up repeated gallery scans. The first gallery load can still take several seconds.
+GitHub's automatic **Source code (zip)** and **Source code (tar.gz)** links contain this repository's tag snapshot. Use the attached **Full source** ZIP above for the complete application source.
 
 Plug in a supported SDR and a 137 MHz weather-satellite antenna. Set your station grid and receiver after opening the app. The portable package includes a detailed usage guide in `README.md`.
